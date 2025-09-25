@@ -1,0 +1,15 @@
+apply plugin: 'java'
+apply plugin: 'application'
+
+repositories {
+    mavenCentral()   // ✅ fix using mavenCentral instead of jcenter
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.hamcrest:hamcrest:2.2'
+}
+
+application {
+    mainClassName = 'com.ncr.test.pyramid.OurProgram'
+}
